@@ -1,0 +1,5 @@
+name: mempalace
+version: 1.0.0
+description: "MemPalace AI memory system integration"
+hooks:
+  - sync_turn
